@@ -1,0 +1,2 @@
+`/coinmarket`
+`/cm`
