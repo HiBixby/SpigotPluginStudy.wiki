@@ -1,0 +1,1 @@
+`/cbuy <coin_id> <amount>`
